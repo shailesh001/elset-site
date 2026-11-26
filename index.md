@@ -28,7 +28,7 @@ Elset won't ask again once you've declined. Turn it on in Settings ▸ Privacy &
 Check that notifications are allowed for Elset in Settings. Alerts are scheduled up to 48 hours ahead, for the soonest 60 passes across all satellites with alerts on, and are topped up each time Elset runs. If "Visible passes only" or "Bright passes only" is on, other passes won't trigger an alert.
 
 ### The app says "Offline · showing cached data". Is something wrong?
-No. Elset keeps tracking from the last data it downloaded, and positions are still worked out on your device. It refreshes automatically when the connection returns. If a data service is busy, Elset waits and retries, and shows cached data meanwhile.
+No. Elset keeps tracking from the last data it downloaded, and positions are still worked out on your device. It refreshes automatically when the connection returns. If a data service is busy, Elset waits and retries, and shows cached data meanwhile.  Satellites show cached data while CelesTrak requests are paused.
 
 ### How accurate are the positions and passes?
 Elset uses the standard SGP4/SDP4 model with the latest published element sets, which are refreshed every three hours. Accuracy is best within a day or two of each element set's date; the detail card shows whether it's Fresh, Aging or Stale. Rise and set times are geometric, without atmospheric refraction, so a satellite near the horizon may appear slightly earlier than shown.
